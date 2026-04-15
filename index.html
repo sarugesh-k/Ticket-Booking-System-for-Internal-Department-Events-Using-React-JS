@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Event Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">College Event Portal</p>
+        <h1>Register for Upcoming Campus Events</h1>
+        <p class="hero-text">
+          A clean and professional registration page for students to view event information
+          and submit their details with ease.
+        </p>
+      </div>
+      <div class="hero-badge">
+        <span>Academic Year 2026</span>
+      </div>
+    </header>
+
+    <main class="content-grid">
+      <section class="event-card">
+        <div class="card-heading">
+          <p class="section-tag">Featured Event</p>
+          <h2>AI Workshop</h2>
+        </div>
+
+        <div class="detail-grid">
+          <article class="detail-item">
+            <span class="detail-label">Department</span>
+            <strong>IT</strong>
+          </article>
+          <article class="detail-item">
+            <span class="detail-label">Venue</span>
+            <strong>Auditorium</strong>
+          </article>
+          <article class="detail-item">
+            <span class="detail-label">Ticket</span>
+            <strong>Free / ₹50</strong>
+          </article>
+          <article class="detail-item">
+            <span class="detail-label">Format</span>
+            <strong>Workshop + Q&amp;A</strong>
+          </article>
+        </div>
+
+        <div class="note-box">
+          <h3>About This Event</h3>
+          <p>
+            Join our practical AI workshop designed for college students interested in modern
+            tools, hands-on demos, and industry-ready skills.
+          </p>
+        </div>
+      </section>
+
+      <section class="form-card">
+        <div class="card-heading">
+          <p class="section-tag">Registration Form</p>
+          <h2>Student Details</h2>
+        </div>
+
+        <form class="registration-form">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your full name">
+
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" placeholder="Enter your email">
+
+          <label for="department">Department</label>
+          <select id="department" name="department">
+            <option value="">Select department</option>
+            <option value="it">IT</option>
+            <option value="cse">CSE</option>
+            <option value="ece">ECE</option>
+            <option value="mech">Mechanical</option>
+          </select>
+
+          <label for="year">Year of Study</label>
+          <select id="year" name="year">
+            <option value="">Select year</option>
+            <option value="1">First Year</option>
+            <option value="2">Second Year</option>
+            <option value="3">Third Year</option>
+            <option value="4">Final Year</option>
+          </select>
+
+          <label for="ticket">Ticket Preference</label>
+          <select id="ticket" name="ticket">
+            <option value="">Choose ticket type</option>
+            <option value="free">Free</option>
+            <option value="paid">₹50</option>
+          </select>
+
+          <button type="submit">Submit Registration</button>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

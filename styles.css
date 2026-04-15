@@ -1,0 +1,223 @@
+:root {
+  --bg: #f4f7f8;
+  --surface: #ffffff;
+  --surface-soft: #f8fbfc;
+  --border: #dbe7ea;
+  --text: #173042;
+  --muted: #5f7483;
+  --blue: #1f6fb2;
+  --green: #2f8f68;
+  --blue-soft: #e9f3fb;
+  --green-soft: #ebf8f1;
+  --shadow: 0 24px 60px rgba(26, 56, 74, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(31, 111, 178, 0.08), transparent 28%),
+    linear-gradient(180deg, #fafcfd 0%, var(--bg) 100%);
+  color: var(--text);
+}
+
+.page-shell {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 40px 20px 56px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-start;
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(233, 243, 251, 0.9));
+  box-shadow: var(--shadow);
+}
+
+.eyebrow,
+.section-tag {
+  margin: 0 0 10px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+
+.hero h1,
+.card-heading h2,
+.note-box h3 {
+  margin: 0;
+}
+
+.hero h1 {
+  max-width: 640px;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.1;
+}
+
+.hero-text {
+  max-width: 620px;
+  margin: 16px 0 0;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.hero-badge {
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: var(--green-soft);
+  color: var(--green);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.event-card,
+.form-card {
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 26px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.card-heading h2 {
+  font-size: 1.8rem;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.detail-item {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface-soft);
+}
+
+.detail-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.detail-item strong {
+  font-size: 1.05rem;
+}
+
+.note-box {
+  margin-top: 22px;
+  padding: 22px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--blue-soft), #f9fdff);
+}
+
+.note-box p {
+  margin: 12px 0 0;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.registration-form {
+  display: grid;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.registration-form label {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.registration-form input,
+.registration-form select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #fbfdfe;
+  color: var(--text);
+  font: inherit;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.registration-form input:focus,
+.registration-form select:focus {
+  border-color: rgba(31, 111, 178, 0.55);
+  box-shadow: 0 0 0 4px rgba(31, 111, 178, 0.12);
+  background: #ffffff;
+}
+
+.registration-form button {
+  margin-top: 8px;
+  padding: 15px 18px;
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--blue), #2f8f68);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.registration-form button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(31, 111, 178, 0.22);
+}
+
+@media (max-width: 840px) {
+  .page-shell {
+    padding: 24px 16px 40px;
+  }
+
+  .hero,
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    flex-direction: column;
+    border-radius: 24px;
+    padding: 24px;
+  }
+
+  .event-card,
+  .form-card {
+    padding: 24px;
+    border-radius: 22px;
+  }
+}
+
+@media (max-width: 560px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
